@@ -1,0 +1,37 @@
+[
+  {
+    "path": "/contractor-marketing/cities/calgary-ab",
+    "title": "Calgary Contractor Marketing for Secondary Suite Renovations",
+    "description": "Build a Calgary contractor marketing page that attracts better secondary-suite enquiries with City resources, project evidence and an intake brief.",
+    "place": "Calgary, Alberta",
+    "published": "2026-12-04",
+    "country": "Canada",
+    "sources": [
+      "https://www.calgary.ca/development/home-building/secondary-suites.html",
+      "https://www.calgary.ca/content/dam/www/pda/pd/documents/permit-checklists/existing-secondary-suite-permit-checklist.pdf",
+      "https://www.calgary.ca/development/home-building/existing-secondary-suite.html",
+      "https://www.calgary.ca/development/home-building/new-secondary-suite.html",
+      "https://www.calgary.ca/development/home-building/new-backyard-suite.html",
+      "https://www.calgary.ca/property-renters/secondary-suites.html",
+      "https://www.calgary.ca/development/permits/using-development-map.html",
+      "https://www.buildershaus.com/guides/turn-project-photos-into-a-case-study",
+      "https://www.buildershaus.com/contractor-marketing",
+      "https://www.buildershaus.com/guides/renovation-project-brief"
+    ]
+  },
+  {
+    "path": "/contractor-marketing/cities/seattle-wa",
+    "title": "Seattle Contractor Marketing for Commercial Tenant Improvements",
+    "description": "Turn a Seattle tenant improvement website into qualified enquiries with a permit-aware intake form, useful case studies and clear bid follow-through.",
+    "place": "Seattle, Washington",
+    "published": "2026-12-04",
+    "country": "United States",
+    "sources": [
+      "https://www.seattle.gov/construction-and-inspections/permits/common-projects/new-businesses",
+      "https://www.seattle.gov/construction-and-inspections/permits/permits-we-issue-%28a-z%29/construction-permit---addition-or-alteration",
+      "https://www.seattle.gov/construction-and-inspections/resources/research-a-project",
+      "https://www.lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/",
+      "https://app.leg.wa.gov/RCW/default.aspx?cite=18.27.100"
+    ]
+  }
+]

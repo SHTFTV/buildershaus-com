@@ -1,6 +1,6 @@
 {
   "directory": "BuildersHaus",
-  "updated": "2026-10-24",
+  "updated": "2026-12-04",
   "registrationMeaning": "Owner-authorized BuildersHaus directory listings; no government-registry verification implied.",
   "businesses": [
     {
@@ -13,8 +13,8 @@
       "tel": "+17787732790",
       "email": "rambowallceiling@gmail.com",
       "website": "https://www.rambowalls.com/",
-      "image": "https://www.buildershaus.com/public/businesses/rambo-wall-ceiling.jpg",
-      "credit": "Rambo brand artwork with BMO Lougheed project photography. Photo: Mason McKenzie / Rambo.",
+      "image": "https://www.buildershaus.com/public/projects/rambo-hatch-reception-acoustic-panels/rambo-hatch-reception-ceiling.jpg",
+      "credit": "Suspended acoustic panels above the Hatch front desk. Photo by Mason McKenzie / Rambo Wall & Ceiling Limited.",
       "desc": "Commercial interiors, acoustic and T-bar ceilings, drywall boarding and finishing, and steel stud framing.",
       "details": [
         [
@@ -27,11 +27,29 @@
         ],
         [
           "See the work before starting the conversation",
-          "Rambo\u2019s website includes project photography and accounts of acoustic ceilings, commercial framing and interior work. Use those examples to explain the result you are considering rather than assuming that every project needs the same system."
+          "Rambo’s website includes project photography and accounts of acoustic ceilings, commercial framing and interior work. Use those examples to explain the result you are considering rather than assuming that every project needs the same system."
         ]
       ],
       "registrationStatus": "registered",
-      "registeredOn": "2026-10-24"
+      "registeredOn": "2026-10-24",
+      "latestProjectPost": "https://www.buildershaus.com/projects/rambo-hatch-reception-acoustic-panels",
+      "projectImages": [
+        {
+          "url": "https://www.buildershaus.com/public/projects/rambo-hatch-reception-acoustic-panels/rambo-hatch-reception-ceiling.jpg",
+          "alt": "Suspended rectangular panels and linear lights above the Hatch reception desk.",
+          "caption": "Suspended acoustic panels above the Hatch front desk. Photo by Mason McKenzie / Rambo Wall & Ceiling Limited."
+        },
+        {
+          "url": "https://www.buildershaus.com/public/projects/rambo-hatch-reception-acoustic-panels/rambo-hatch-overhead-panel.jpg",
+          "alt": "A closer upward view of a suspended acoustic panel and linear light in the Hatch lobby.",
+          "caption": "One acoustic ceiling panel seen from below at Hatch reception. Photo by Mason McKenzie / Rambo Wall & Ceiling Limited."
+        },
+        {
+          "url": "https://www.buildershaus.com/public/projects/rambo-hatch-reception-acoustic-panels/rambo-hatch-seating-wall.jpg",
+          "alt": "Hatch reception seating with a dark blue bench and wall display beside the front counter.",
+          "caption": "The seating and display wall beside the Hatch reception desk. Photo by Mason McKenzie / Rambo Wall & Ceiling Limited."
+        }
+      ]
     },
     {
       "slug": "beewarm",
@@ -53,11 +71,11 @@
         ],
         [
           "Coordinate a strata fireplace service day",
-          "Councils and property managers can discuss a coordinated fireplace-service block. Current estimates are $140 each for 1\u20134 fireplaces, $120 for 5\u20139, $100 for 10\u201319 and $85 for 20 or more, before tax. Group rates require tight same-property bookings approved by Robert."
+          "Councils and property managers can discuss a coordinated fireplace-service block. Current estimates are $140 each for 1–4 fireplaces, $120 for 5–9, $100 for 10–19 and $85 for 20 or more, before tax. Group rates require tight same-property bookings approved by Robert."
         ],
         [
           "Prepare a booking enquiry",
-          "BeeWarm\u2019s public fireplace planning page helps owners and organizers collect the information needed for a service discussion. The staff booking app is in private beta; a public enquiry is not an instantly confirmed appointment. Automatic customer confirmations and online payment are not connected."
+          "BeeWarm’s public fireplace planning page helps owners and organizers collect the information needed for a service discussion. The staff booking app is in private beta; a public enquiry is not an instantly confirmed appointment. Automatic customer confirmations and online payment are not connected."
         ]
       ],
       "registrationStatus": "registered",
@@ -73,8 +91,8 @@
       "tel": "+16047580014",
       "email": "Lsfencingandmetalwork@gmail.com",
       "website": "https://lsfencingandmetalwork.com/",
-      "image": "https://www.buildershaus.com/public/businesses/ls-fencing-metal-work.jpg",
-      "credit": "LS Fencing & Metal Work approved brand/share artwork, supplied through the business website.",
+      "image": "https://www.buildershaus.com/public/projects/ls-fencing-abbotsford-chain-link-chilliwack-handrail/ls-fencing-abbotsford-privacy-chain-link.jpg",
+      "credit": "Privacy slats on a six-foot black chain-link fence in Abbotsford. Photo by LS Fencing & Metal Work.",
       "desc": "Commercial, industrial, strata and residential fencing, gates, welding and metal-work enquiries.",
       "details": [
         [
@@ -91,7 +109,25 @@
         ]
       ],
       "registrationStatus": "registered",
-      "registeredOn": "2026-10-24"
+      "registeredOn": "2026-10-24",
+      "latestProjectPost": "https://www.buildershaus.com/projects/ls-fencing-abbotsford-chain-link-chilliwack-handrail",
+      "projectImages": [
+        {
+          "url": "https://www.buildershaus.com/public/projects/ls-fencing-abbotsford-chain-link-chilliwack-handrail/ls-fencing-abbotsford-privacy-chain-link.jpg",
+          "alt": "Black chain-link privacy slats beside tall evergreens on an Abbotsford fence project.",
+          "caption": "Privacy slats on a six-foot black chain-link fence in Abbotsford. Photo by LS Fencing & Metal Work."
+        },
+        {
+          "url": "https://www.buildershaus.com/public/projects/ls-fencing-abbotsford-chain-link-chilliwack-handrail/ls-fencing-abbotsford-open-chain-link.jpg",
+          "alt": "Open black chain-link fence and posts beneath mature evergreen branches in Abbotsford.",
+          "caption": "Open black mesh along the wooded stretch of the same Abbotsford fence. Photo by LS Fencing & Metal Work."
+        },
+        {
+          "url": "https://www.buildershaus.com/public/projects/ls-fencing-abbotsford-chain-link-chilliwack-handrail/ls-fencing-chilliwack-curved-handrail.jpg",
+          "alt": "Three horizontal metal rails follow a curved row of concrete blocks beside a field in Chilliwack.",
+          "caption": "The wide Chilliwack photo shows the rail following the roadside curve. Photo by LS Fencing & Metal Work."
+        }
+      ]
     }
   ]
 }
